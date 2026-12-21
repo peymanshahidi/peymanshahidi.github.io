@@ -1,0 +1,40 @@
+# Media coverage, keyed by the paper's BibTeX key in _bibliography/papers.bib.
+# Rendered by _includes/media_coverage.liquid as one "Media Coverage:" line under the paper's buttons.
+# Hovering an outlet name shows the headline and month; clicking opens the article.
+# Items appear in the order listed.
+
+NBERc15309: # The Coasean Singularity? Demand, Supply, and Market Design with AI Agents
+  - outlet: The Economist
+    title: "AI will redraw the boundaries of companies"
+    date: 2026-12-17
+    url: https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies
+  - outlet: The Washington Post
+    title: "Hate buying a car? Maybe AI can do it for you."
+    date: 2026-12-21
+    url: https://www.washingtonpost.com/business/2026/12/21/hate-buying-car-maybe-ai-can-do-it-you/
+  - outlet: NPR
+    title: "Would you let an AI agent read your emails to save $54?"
+    date: 2026-12-09
+    url: https://www.npr.org/2026/12/09/nx-s1-6069926/would-you-let-an-ai-agent-read-your-emails-to-save-54
+  - outlet: MIT Sloan
+    title: "Agentic AI, explained"
+    date: 2026-02-18
+    url: https://mitsloan.mit.edu/ideas-made-to-matter/agentic-ai-explained
+  - outlet: MIT IDE
+    title: "How AI Agents for Commerce Could Shape Future Markets"
+    date: 2026-05-13
+    url: https://ide.mit.edu/insights/how-ai-agents-for-commerce-could-shape-future-markets/
+  - outlet: Marginal Revolution
+    title: "Will there be a Coasean singularity?"
+    date: 2025-10-22
+    url: https://marginalrevolution.com/marginalrevolution/2025/10/will-there-be-a-coasean-singularity.html
+
+shahidi2025ai: # Chaining Tasks, Redefining Work: A Theory of AI Automation
+  - outlet: MIT Sloan
+    title: "How AI is reshaping workflows and redefining jobs"
+    date: 2026-04-22
+    url: https://mitsloan.mit.edu/ideas-made-to-matter/how-ai-reshaping-workflows-and-redefining-jobs
+  - outlet: MIT IDE
+    title: "Rethinking When AI Agents Should Make Decisions…For ‘Us’"
+    date: 2026-09-02
+    url: https://ide.mit.edu/insights/rethinking-when-ai-agents-should-make-decisionsfor-us/

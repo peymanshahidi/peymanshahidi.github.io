@@ -925,6 +925,33 @@ footer.sticky-bottom {
         }
       }
 
+      // One-line media coverage under the buttons (_includes/media_coverage.liquid)
+      .media-coverage {
+        font-size: 0.8rem;
+        line-height: 1.55;
+        margin-top: 0.4rem;
+        color: var(--global-text-color-light);
+
+        .media-coverage-label {
+          font-weight: 600;
+          margin-right: 0.1rem;
+          white-space: nowrap;
+          color: var(--global-text-color);
+        }
+
+        // the template puts &nbsp; before and a space after each "·", so these margins add to that spacing
+        .media-coverage-sep {
+          margin: 0 0.15rem;
+          opacity: 0.6;
+          color: var(--global-text-color);
+        }
+
+        a {
+          color: var(--global-theme-color);
+          white-space: nowrap; // wrap between outlets, never inside a name
+        }
+      }
+
       .badges {
         padding-bottom: 0.5rem;
         span {

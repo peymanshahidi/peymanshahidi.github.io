@@ -139,7 +139,8 @@
       </div>
     </div>
   </nav>
-  {% if site.enable_progressbar %}
+  {% comment %} The bar is fixed just below the navbar, so it only makes sense with a fixed navbar; otherwise it floats over the page. {% endcomment %}
+  {% if site.enable_progressbar and site.navbar_fixed %}
     <!-- Scrolling Progress Bar -->
     <progress id="progress" value="0">
       <div class="progress-container">

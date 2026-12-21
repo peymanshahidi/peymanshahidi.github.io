@@ -324,6 +324,7 @@
         {% endfor %}
       {% endif %}
     </div>
+    {% include media_coverage.liquid key=entry.key %}
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
       {% if entry.altmetric and entry.altmetric != 'false' %}
