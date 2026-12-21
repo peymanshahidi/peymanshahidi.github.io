@@ -12,6 +12,10 @@ NBERc15309: # The Coasean Singularity? Demand, Supply, and Market Design with AI
     title: "Hate buying a car? Maybe AI can do it for you."
     date: 2026-12-21
     url: https://www.washingtonpost.com/business/2026/12/21/hate-buying-car-maybe-ai-can-do-it-you/
+  - outlet: Marginal Revolution
+    title: "Will there be a Coasean singularity?"
+    date: 2025-10-22
+    url: https://marginalrevolution.com/marginalrevolution/2025/10/will-there-be-a-coasean-singularity.html
   - outlet: NPR
     title: "Would you let an AI agent read your emails to save $54?"
     date: 2026-12-09
@@ -24,10 +28,6 @@ NBERc15309: # The Coasean Singularity? Demand, Supply, and Market Design with AI
     title: "How AI Agents for Commerce Could Shape Future Markets"
     date: 2026-05-13
     url: https://ide.mit.edu/insights/how-ai-agents-for-commerce-could-shape-future-markets/
-  - outlet: Marginal Revolution
-    title: "Will there be a Coasean singularity?"
-    date: 2025-10-22
-    url: https://marginalrevolution.com/marginalrevolution/2025/10/will-there-be-a-coasean-singularity.html
 
 shahidi2025ai: # Chaining Tasks, Redefining Work: A Theory of AI Automation
   - outlet: MIT Sloan
