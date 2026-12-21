@@ -927,7 +927,7 @@ footer.sticky-bottom {
 
       // One-line media coverage under the buttons (_includes/media_coverage.liquid)
       .media-coverage {
-        font-size: 0.8rem;
+        font-size: 0.72rem; // ~11.5px: one point below the old 0.8rem, well under the 14px author line
         line-height: 1.55;
         margin-top: 0.4rem;
         color: var(--global-text-color-light);
